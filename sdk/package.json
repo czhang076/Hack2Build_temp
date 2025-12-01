@@ -1,0 +1,52 @@
+{
+  "name": "@agentseek/sdk",
+  "version": "0.1.0",
+  "description": "TypeScript SDK for AgentSeek - Discovery & Trust Layer for AI Agents on Avalanche",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "src"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts",
+    "dev": "tsup src/index.ts --format cjs,esm --dts --watch",
+    "lint": "eslint src/",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "avalanche",
+    "kite",
+    "ai-agents",
+    "web3",
+    "erc-8004",
+    "x402",
+    "agentseek"
+  ],
+  "author": "AgentSeek Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/czhang076/Hack2Build_temp"
+  },
+  "peerDependencies": {
+    "viem": "^2.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.3.0",
+    "viem": "^2.21.0",
+    "vitest": "^1.0.0"
+  }
+}

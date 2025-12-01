@@ -1,0 +1,29 @@
+{
+  "name": "@agentseek/x402-relayer",
+  "version": "0.1.0",
+  "description": "x402 Payment Relayer - HTTP 402 Payment Gateway for AgentSeek",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "test": "vitest run"
+  },
+  "keywords": [
+    "x402",
+    "http-402",
+    "payment-required",
+    "avalanche",
+    "agentseek"
+  ],
+  "author": "AgentSeek Team",
+  "license": "MIT",
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20241205.0",
+    "typescript": "^5.3.0",
+    "vitest": "^1.0.0",
+    "wrangler": "^3.99.0"
+  },
+  "dependencies": {
+    "viem": "^2.21.0"
+  }
+}

@@ -1,0 +1,18 @@
+name = "agentseek-x402-relayer"
+main = "src/index.ts"
+compatibility_date = "2024-12-01"
+
+[vars]
+CHAIN = "fuji"
+AGENT_REGISTRY = "0x753D8D0C5970c9B0a5E7B4A4010A79BE7d7Ab78F"
+PAYMENT_ESCROW = "0xB987D672d840C4b6E2B6346690bBd2755693e308"
+
+# Secrets (set via `wrangler secret put`)
+# PRIVATE_KEY = "0x..."
+
+[dev]
+port = 8787
+
+# Production deployment
+# [env.production]
+# vars = { CHAIN = "mainnet" }

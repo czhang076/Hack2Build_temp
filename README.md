@@ -323,11 +323,19 @@ sdk.wrapAPI(expressApp, { price: 0.10 })
 
 ## 🔮 Roadmap & Future Work
 
-### Phase 1: Hackathon MVP  
-- [ ] AgentRegistry.sol with staking + pagination
-- [ ] TrustGate frontend (explorer + registration)
-- [ ] Demo deployment on Fuji
-- [ ] Prototype documentation
+### Phase 1: Hackathon MVP ✅ COMPLETE
+- [ ] AgentRegistry.sol with staking + pagination + AccessControl
+- [ ] PaymentEscrow.sol with x402-style escrow payments
+- [ ] TrustGate frontend (explorer + staking + payments pages)
+- [ ] Deployment on Fuji testnet
+
+### Deployed Contracts (Avalanche Fuji)
+| Contract | Address |
+|----------|---------|
+| AgentRegistry | `0x753D8D0C5970c9B0a5E7B4A4010A79BE7d7Ab78F` |
+| PaymentEscrow | `0xB987D672d840C4b6E2B6346690bBd2755693e308` |
+| ServiceAgreement | `0xb0Cbf96A75B004171277E05Cf622953AF0a578E6` |
+| ReputationOracle | `0x115c61a7b089d62038c1830b3cBDAfd763C1136c` |
 
 ### Phase 2: Production Beta
 - [ ] Ponder indexer (Avalanche C-Chain)
@@ -362,7 +370,7 @@ sdk.wrapAPI(expressApp, { price: 0.10 })
 
 
 ### Technical Documentation
-- **KITE Whitepaper:** https://docs.gokite.ai/
+- **KITE docs:** https://docs.gokite.ai/
 - **KITE + Avalanche Context:** https://www.notion.so/Avax-Hack2Build-KITE-2b983f115a9c80328556c1d24f1fab95
 - **ERC-8004 Draft:** https://eips.ethereum.org/EIPS/eip-8004
 - **awesome-erc8004:** https://github.com/sudeepb02/awesome-erc8004?tab=readme-ov-file#what-is-erc-8004

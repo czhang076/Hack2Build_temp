@@ -1,0 +1,23 @@
+{
+  "name": "@agentseek/indexer",
+  "version": "0.1.0",
+  "description": "Ponder indexer for AgentSeek - Event indexing and GraphQL API",
+  "private": true,
+  "scripts": {
+    "dev": "ponder dev",
+    "start": "ponder start",
+    "codegen": "ponder codegen",
+    "serve": "ponder serve"
+  },
+  "dependencies": {
+    "ponder": "^0.15.12",
+    "hono": "^4.6.0",
+    "viem": "^2.21.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
